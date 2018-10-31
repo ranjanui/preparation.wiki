@@ -1,3 +1,5 @@
+Ref: (https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter)[https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter]
+
 ##### Challenge 1
 
 Your goal in this kata is to implement a difference function, which subtracts one list from another and returns the result.

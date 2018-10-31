@@ -1,4 +1,4 @@
-Ref: (https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter)[https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter]
+Ref: [https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter](https://www.codewars.com/kata/you-only-need-one-beginner?utm_source=newsletter)
 
 ##### Challenge 1
 
